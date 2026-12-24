@@ -1,22 +1,34 @@
 #EXTM3U
 # Playlist: Kenh Tieng Viet Tong Hop
-# Note: YouTube channel URLs are external channel links, not direct HLS/M3U8 streams.
-# APTV must support opening YouTube URLs externally for these entries to work as intended.
+# YouTube entries are channel links for external opening, not direct HLS/M3U8 streams.
+# Playback depends on APTV accepting YouTube URLs as external links.
+
+#EXTINF:-1 group-title="LAM DONG TV" tvg-name="Bao va PTTH Lam Dong",Bao va Phat thanh - Truyen hinh Lam Dong (kenh chinh thuc)
+https://www.youtube.com/channel/UC3iYWq51SM1d0IJsijvjyUw
+#EXTINF:-1 group-title="LAM DONG TV" tvg-name="Lam Dong 365",Lam Dong 365
+https://www.youtube.com/@baoptthlamdong
+#EXTINF:-1 group-title="LAM DONG TV" tvg-name="LTV Stories",LTV Stories
+https://www.youtube.com/@LTVstories_1
+#EXTINF:-1 group-title="LAM DONG TV" tvg-name="Nha Nong TV",Nha Nong TV
+https://www.youtube.com/@NhanongTV
 
 #EXTINF:-1 group-title="TRUYEN HINH - TIN TUC" tvg-name="VTV24",VTV24 - Tin tuc
 https://www.youtube.com/@vtv24
 #EXTINF:-1 group-title="TRUYEN HINH - GIAI TRI" tvg-name="VTV Giai Tri",VTV Giai Tri
 https://www.youtube.com/@VTVGiaiTriOfficial
+
 #EXTINF:-1 group-title="THE THAO" tvg-name="On Sports Plus",On Sports Plus - VTVcab
 https://www.youtube.com/@OnSportsPlus
 #EXTINF:-1 group-title="THE THAO" tvg-name="On Sports",On Sports - VTVcab
 https://www.youtube.com/@OnSportschannel
 #EXTINF:-1 group-title="THE THAO" tvg-name="Truc Tiep Bong Chuyen",Truc Tiep Bong Chuyen - VTVcab
 https://www.youtube.com/@Tr%E1%BB%B1cTi%E1%BA%BFpB%C3%B3ngChuy%E1%BB%81n
+
 #EXTINF:-1 group-title="CA NHAC" tvg-name="POPS Music",POPS Music
 https://www.youtube.com/@POPSMUSIC
 #EXTINF:-1 group-title="CA NHAC" tvg-name="YEAH1 MUSIC",YEAH1 MUSIC
 https://www.youtube.com/@yeah1music
+
 #EXTINF:-1 group-title="THIEU NHI" tvg-name="POPS Kids",POPS Kids
 https://www.youtube.com/@POPSKids
 #EXTINF:-1 group-title="THIEU NHI" tvg-name="Kenh Thieu Nhi BHMedia",Kenh Thieu Nhi - BHMedia
