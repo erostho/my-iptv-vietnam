@@ -164,7 +164,3 @@ https://live.mediatech.vn/live/2859591eef2e92249b682db021f4247c364/playlist.m3u8
 https://live.baoquangninh.vn/qtvlive/tv3live.m3u8
 #EXTINF:-1 group-title="🇻🇳| Địa phương"tvg-logo="https://i.imgur.com/xjkm6Zg.png",TH Sơn La
 https://live.mediatech.vn/live/28595222e707a364251b8724717894baa46/playlist.m3u8
-#EXTINF:-1 tvg-id="lamdong1" group-title="Truyền hình Lâm Đồng",LTV1 - Lâm Đồng (nguồn cộng đồng)
-https://freem3u.xyz/api/live/play.m3u8?vid=50
-#EXTINF:-1 tvg-id="lamdong2" group-title="Truyền hình Lâm Đồng",LTV2 - Lâm Đồng (nguồn cộng đồng)
-https://freem3u.xyz/api/live/play.m3u8?vid=45
