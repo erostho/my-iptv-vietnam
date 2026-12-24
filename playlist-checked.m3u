@@ -166,3 +166,9 @@ https://live.baoquangninh.vn/qtvlive/tv3live.m3u8
 https://live.mediatech.vn/live/28595222e707a364251b8724717894baa46/playlist.m3u8
 #EXTINF:-1 group-title="YOUTUBE",YouTube - Playlist nhạc (thử nghiệm)
 https://www.youtube.com/playlist?list=PLSdZ2Gv4bw6s
+#EXTINF:-1 group-title="LAM DONG",LTV1 - Lam Dong (thu nghiem)
+https://live.fptplay53.net/epzsd1/lamdong_hls.smil/chunklist.m3u8
+#EXTINF:-1 group-title="LAM DONG",LTV2 - Lam Dong (thu nghiem)
+https://live.fptplay53.net/epzsd1/lamdong01_hls.smil/chunklist.m3u8
+#EXTINF:-1 group-title="LAM DONG",LTV - Luong cu (thu nghiem)
+http://118.107.85.5:1935/live/smil:LTV.smil/chunklist_b1384000.m3u8
