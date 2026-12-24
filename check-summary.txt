@@ -1,0 +1,4 @@
+Total: 206
+OK: 82
+REVIEW: 110
+BAD: 14

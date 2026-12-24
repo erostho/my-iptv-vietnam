@@ -1,0 +1,207 @@
+index,channel,result,http_status,note,url
+1,An Ninh TV HD (1080p),REVIEW,502,HTTP/network failure,https://freem3u.xyz/api/live/play.m3u8?vid=20
+2,ANTV (1080p),REVIEW,403,Access denied / possibly region restricted,https://liveh12.vtvprime.vn/hls/ANNINHTV/index.m3u8
+3,Binh Thuan TV (1080p) [Geo-blocked],REVIEW,403,Access denied / possibly region restricted,https://1011154949.vnns.net/CDN-FPT02/BINHTHUAN-SD-720p/playlist.m3u8
+4,Cà Mau TV (720p) [Geo-blocked],OK,200,Playlist and sample segment responded,https://tv.ctvcamau.vn/live/tv/tv.m3u8
+5,Can Tho TV 2 (1080p),OK,200,Playlist and sample segment responded,https://live.canthotv.vn/cs2/live.stream/playlist.m3u8
+6,Cần Thơ TV1 (1080p),OK,200,Playlist and sample segment responded,https://live.canthotv.vn/live/tv/chunklist.m3u8
+7,Cần Thơ TV3 (1080p),OK,200,Playlist and sample segment responded,https://live.canthotv.vn/cs3/tv/chunklist.m3u8
+8,Cao Bằng TV (720p),BAD,404,Master playlist OK; variant failed: HTTP/network failure,https://stream.thingnet.vn/live/smil:CRTV.smil/chunklist.m3u8
+9,Đà Nẵng TV1 (1080p) [Not 24/7],OK,200,Playlist and sample segment responded,https://live.mediatech.vn/live/285b59a111d76974225a8e3004bfc31a509/chunklist.m3u8
+10,Đà Nẵng TV2 (1080p) [Not 24/7],OK,200,Playlist and sample segment responded,https://live.mediatech.vn/live/2859145290d0d7947ef88b6240123b62474/chunklist.m3u8
+11,Đắk Lắk TV (720p),OK,200,Playlist and sample segment responded,https://cdn.drt.vn/live/285a27750861b964c27af22091662a74f2f/chunklist.m3u8
+12,Dien Bien TV (1080p),OK,200,Playlist and sample segment responded,https://stream.langsontv.vn/live/2855dfeccb7f49a41a2b0441b3bfeda413c/playlist.m3u8
+13,Đồng Nai 1 (480p) [Not 24/7],BAD,404,Master playlist OK; variant failed: HTTP/network failure,http://118.107.85.4:1935/live/smil:DNTV1.smil/chunklist.m3u8
+14,Dong Nai TV 1 (1080p),REVIEW,502,HTTP/network failure,https://freem3u.xyz/api/live/play.m3u8?vid=53
+15,Dong Nai TV 1 (720p),OK,200,Playlist and sample segment responded,https://vtvgolive-ott3.vtvdigital.vn/live/dongnai1tv/chunklist_2.m3u8
+16,Dong Nai TV 1 (720p) [Geo-blocked],OK,200,Playlist and sample segment responded,https://vtvgoliveapp1-aws-plus-tn.vtvdigital.vn/aws-dp/dongnai1tv/playlist.m3u8
+17,Dong Nai TV 2 (1080p),REVIEW,502,HTTP/network failure,https://freem3u.xyz/api/live/play.m3u8?vid=255
+18,Dong Nai TV 2 (720p),OK,200,Playlist and sample segment responded,https://vtvgolive-ott3.vtvdigital.vn/live/dongnai2tv/chunklist_2.m3u8
+19,Dong Nai TV 3 (720p),BAD,404,HTTP/network failure,https://dethich.pw/dongnai3/index.m3u8
+20,Đồng Tháp TV1 (720p),REVIEW,403,Access denied / possibly region restricted,https://liveh34.vtvprime.vn/hls/DONGTHAPTV/index.m3u8
+21,Đồng Tháp TV2 (540p),OK,200,Playlist and sample segment responded,https://618b88f69e53b.streamlock.net/THDT2/thdttv2/chunklist.m3u8
+22,Gia Lai TV (720p),OK,200,Playlist and sample segment responded,http://tldigital-17th06day-tl9648290.duckdns.org/tv.m3u8
+23,Ha Tinh TV (720p),BAD,204,HTTP/network failure,https://cohauw9bgpvod.vcdn.cloud/httv1/index.m3u8
+24,HanoiTV1 (720p),REVIEW,403,Access denied / possibly region restricted,https://liveh34.vtvprime.vn/hls/HANOI1TV/index.m3u8
+25,HTV1 (1080p),REVIEW,502,HTTP/network failure,https://freem3u.xyz/api/live/play.m3u8?vid=190
+26,HTV1 (720p),OK,200,Playlist and sample segment responded,https://dethich.pw/htv1/index.m3u8
+27,HTV2 (1080p),REVIEW,502,HTTP/network failure,https://freem3u.xyz/api/live/play.m3u8?vid=191
+28,HTV2 (720p),BAD,404,Playlist loaded but sample segment failed,https://dethich.pw/htv2/index.m3u8
+29,HTV3 (1080p),REVIEW,502,HTTP/network failure,https://freem3u.xyz/api/live/play.m3u8?vid=192
+30,HTV3 (720p),BAD,404,Playlist loaded but sample segment failed,https://dethich.pw/htv3/index.m3u8
+31,HTV4 (1080p),REVIEW,502,HTTP/network failure,https://freem3u.xyz/api/live/play.m3u8?vid=9
+32,HTV4 (720p),OK,200,Playlist and sample segment responded,https://dethich.pw/htv4/index.m3u8
+33,HTV5 (1080p),REVIEW,502,HTTP/network failure,https://freem3u.xyz/api/live/play.m3u8?vid=151
+34,HTV7 (1080p),REVIEW,502,HTTP/network failure,https://freem3u.xyz/api/live/play.m3u8?vid=193
+35,HTV7 (720p),OK,200,Playlist and sample segment responded,https://dethich.pw/htv7/index.m3u8
+36,HTV7 (1080p) [Geo-blocked],REVIEW,403,Access denied / possibly region restricted,https://1011154949.vnns.net/CDN-FPT02/HTV7-HD-1080p/playlist.m3u8
+37,HTV9 (1080p),REVIEW,502,HTTP/network failure,https://freem3u.xyz/api/live/play.m3u8?vid=194
+38,HTV9 (720p),OK,200,Playlist and sample segment responded,https://dethich.pw/htv9/index.m3u8
+39,HTV Sports (1080p),OK,200,Playlist and sample segment responded,https://dethich.pw/htvthethao/index.m3u8
+40,HTVC Family (720p),OK,200,Playlist and sample segment responded,https://dethich.pw/htvcgiadinh/index.m3u8
+41,HTVC Movies (720p),OK,200,Playlist and sample segment responded,https://dethich.pw/htvcphim/index.m3u8
+42,HTVC Plus (1080p),REVIEW,502,HTTP/network failure,https://freem3u.xyz/api/live/play.m3u8?vid=132
+43,HTVC Pure Vietnamese (1080p),REVIEW,502,HTTP/network failure,https://freem3u.xyz/api/live/play.m3u8?vid=13
+44,HTVC Travel and Life (1080p),REVIEW,502,HTTP/network failure,https://freem3u.xyz/api/live/play.m3u8?vid=133
+45,HTVC Women (720p),OK,200,Playlist and sample segment responded,https://dethich.pw/htvcphunu/index.m3u8
+46,Hung Yen TV (480p),REVIEW,0,HTTP/network failure,https://ott3.nethubtv.vn/live/hungyentv/playlist.m3u8
+47,Lang Son TV (720p) [Geo-blocked],OK,200,Playlist and sample segment responded,https://stream.langsontv.vn/live/285c78da0c246524c90917842f8de03bd21/playlist.m3u8
+48,Lào Cai TV (1080p),OK,200,Playlist and sample segment responded,https://live.baolaocai.vn/channel2/stream.m3u8
+49,Nghe An TV (720p),OK,200,Playlist and sample segment responded,https://67tz1gnwrvxic.cmccdn.net/hls/NGHEANTV/03.m3u8
+50,Nghệ An TV (1080p),OK,200,Playlist and sample segment responded,https://live.mediatech.vn/live/2859591eef2e92249b682db021f4247c364/chunklist.m3u8
+51,ON BiBi (1080p),REVIEW,502,HTTP/network failure,https://freem3u.xyz/api/live/play.m3u8?vid=178
+52,ON Cine,REVIEW,502,HTTP/network failure,https://freem3u.xyz/api/live/play.m3u8?vid=176
+53,ON E Channel (1080p),REVIEW,502,HTTP/network failure,https://freem3u.xyz/api/live/play.m3u8?vid=182
+54,ON Info TV (1080p),REVIEW,502,HTTP/network failure,https://freem3u.xyz/api/live/play.m3u8?vid=189
+55,ON Kids (720p),REVIEW,502,HTTP/network failure,https://freem3u.xyz/api/live/play.m3u8?vid=179
+56,ON Life (720p),REVIEW,502,HTTP/network failure,https://freem3u.xyz/api/live/play.m3u8?vid=188
+57,ON Movies (720p),REVIEW,502,HTTP/network failure,https://freem3u.xyz/api/live/play.m3u8?vid=181
+58,ON Music (1080p),REVIEW,502,HTTP/network failure,https://freem3u.xyz/api/live/play.m3u8?vid=185
+59,ON O2TV (1080p),REVIEW,502,HTTP/network failure,https://freem3u.xyz/api/live/play.m3u8?vid=136
+60,ON Style TV (1080p),REVIEW,502,HTTP/network failure,https://freem3u.xyz/api/live/play.m3u8?vid=184
+61,ON Trending TV (1080p),REVIEW,502,HTTP/network failure,https://freem3u.xyz/api/live/play.m3u8?vid=186
+62,ON Vie Dramas (1080i),REVIEW,502,HTTP/network failure,https://freem3u.xyz/api/live/play.m3u8?vid=177
+63,ON Vie Giai Tri (1080p),REVIEW,502,HTTP/network failure,https://freem3u.xyz/api/live/play.m3u8?vid=180
+64,QPVN HD (1080p),REVIEW,403,Access denied / possibly region restricted,https://liveh12.vtvprime.vn/hls/QPTV/index.m3u8
+65,QPVN HD (1080p),OK,200,Playlist and sample segment responded,https://qpvn.vn/live/qpvn/master.m3u8
+66,Quang Nam TV,REVIEW,502,HTTP/network failure,https://freem3u.xyz/api/live/play.m3u8?vid=80
+67,Quảng Ngãi TV1 (1080p),OK,200,Playlist and sample segment responded,https://live.mediatech.vn/live/285aaa79b4b265a457d81bb72bc32e2c114/chunklist.m3u8
+68,SCTV2 (720p),OK,200,Playlist and sample segment responded,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv2/master.m3u8
+69,SCTV3 (720p),OK,200,Playlist and sample segment responded,https://vtvgolive-sctvdrm.vtvdigital.vn/bsod999cuteptgyoutuber/1234567890/manifest/sctv3/master.m3u8
+70,SCTV4 (720p),OK,200,Playlist and sample segment responded,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv4/master.m3u8
+71,SCTV6 (720p),OK,200,Playlist and sample segment responded,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv6/master.m3u8
+72,SCTV7 (720p),OK,200,Playlist and sample segment responded,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv7/master.m3u8
+73,SCTV9 (720p),OK,200,Playlist and sample segment responded,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv9/master.m3u8
+74,SCTV11 (720p),OK,200,Playlist and sample segment responded,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv11/master.m3u8
+75,SCTV12 (720p),OK,200,Playlist and sample segment responded,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv12/master.m3u8
+76,SCTV13 (720p),OK,200,Playlist and sample segment responded,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv13/master.m3u8
+77,SCTV14 (720p),OK,200,Playlist and sample segment responded,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv14/master.m3u8
+78,SCTV16 (720p),OK,200,Playlist and sample segment responded,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv16/master.m3u8
+79,SCTV18 (720p),OK,200,Playlist and sample segment responded,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv18/master.m3u8
+80,SCTV19 (720p),OK,200,Playlist and sample segment responded,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv19/master.m3u8
+81,SCTV20 (720p),OK,200,Playlist and sample segment responded,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/sctv20/master.m3u8
+82,Tây Ninh TV (720p),OK,200,Playlist and sample segment responded,https://live-hq.evgcdn.net/live/2851dc2c9af68834814a89e61db0faee561/chunklist.m3u8
+83,Thái Nguyên TV (720p),OK,200,Playlist and sample segment responded,https://streaming.thainguyentv.vn/hls/livestream.m3u8
+84,TVB Vietnam (1080p),OK,200,Playlist and sample segment responded,https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist/amg01868-tvbusa-tvbvietnam-tvbanywhereus/playlist.m3u8
+85,Vietnam Today (1080p),OK,200,Playlist and sample segment responded,https://amagi-live.ondemandkorea.com/amgplt0456.m3u8
+86,Vietnam Today (1080p),REVIEW,0,HTTP/network failure,https://live.tvon.vn/s8/hls/vntoday/index.m3u8
+87,Vinh Long TV 1 (720p),OK,200,Playlist and sample segment responded,https://dethich.pw/thvl1/index.m3u8
+88,Vinh Long TV 1 (576p) [Not 24/7],REVIEW,403,Access denied / possibly region restricted,http://125hvt.ddns.net:21585/thvl1/playlist.m3u8
+89,Vinh Long TV 2 (1080p),REVIEW,403,Access denied / possibly region restricted,https://1011154949.vnns.net/CDN-FPT02/THVL2-HD-1080p/playlist.m3u8
+90,Vinh Long TV 2 (720p),OK,200,Playlist and sample segment responded,https://dethich.pw/thvl2/index.m3u8
+91,Vinh Long TV 3 (720p),OK,200,Playlist and sample segment responded,https://dethich.pw/thvl3/index.m3u8
+92,Vinh Long TV 4 (720p),OK,200,Playlist and sample segment responded,https://dethich.pw/thvl4/index.m3u8
+93,Vinh Long TV 5 (1080p),REVIEW,502,HTTP/network failure,https://freem3u.xyz/api/live/play.m3u8?vid=91
+94,Vinh Long TV 5 (720p),OK,200,Playlist and sample segment responded,https://dethich.pw/thvl5/index.m3u8
+95,VTV1 HD (720p),OK,200,Playlist and sample segment responded,https://dethich.pw/vtv1/index.m3u8
+96,VTV1 HD (720p),OK,200,Playlist and sample segment responded,https://luuchieu.truyenhinhso.vn/media/live/C90B082632CD4A75F4B3EDB3/index.m3u8
+97,VTV2 HD (1080p),REVIEW,403,Access denied / possibly region restricted,http://125hvt.ddns.net:21585/vtv2/playlist.m3u8
+98,VTV2 HD (720p),OK,200,Playlist and sample segment responded,https://dethich.pw/vtv2/index.m3u8
+99,VTV3 HD (720p),OK,200,Playlist and sample segment responded,https://dethich.pw/vtv3/index.m3u8
+100,VTV4 HD (720p),OK,200,Playlist and sample segment responded,https://dethich.pw/vtv4/index.m3u8
+101,VTV4 HD (720p),OK,200,Playlist and sample segment responded,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv4/master.m3u8
+102,VTV5 HD (720p),OK,200,Playlist and sample segment responded,https://dethich.pw/vtv5/index.m3u8
+103,VTV5 Tay Nam Bo HD (1080p),OK,200,Playlist and sample segment responded,https://dethich.pw/vtv5tnb/index.m3u8
+104,VTV5 Tay Nguyen HD (1080p),OK,200,Playlist and sample segment responded,http://dethich.pw/vtv5tn/index.m3u8
+105,VTV6 (720p),OK,200,Playlist and sample segment responded,https://dethich.pw/vtv6/index.m3u8
+106,VTV7 HD (720p),OK,200,Playlist and sample segment responded,https://dethich.pw/vtv7/index.m3u8
+107,VTV7 HD (720p),OK,200,Playlist and sample segment responded,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv7/master.m3u8
+108,VTV8 HD (720p),BAD,404,HTTP/network failure,https://dethich.pw/vtv8/index.m3u8
+109,VTV8 HD (720p),OK,200,Playlist and sample segment responded,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv8/master.m3u8
+110,VTV9 HD (720p),BAD,404,HTTP/network failure,https://dethich.pw/vtv9/index.m3u8
+111,VTV9 HD (720p),OK,200,Playlist and sample segment responded,https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv9/master.m3u8
+112,VTV10 (720p),BAD,404,HTTP/network failure,https://dethich.pw/vtv10/index.m3u8
+113,VTV3 (576p),REVIEW,403,Access denied / possibly region restricted,http://125hvt.ddns.net:21585/vtv3/playlist.m3u8
+114,Dong Thap TV (720p),REVIEW,0,HTTP/network failure,https://tldigital-babikieumypt-22th2.duckdns.org/THDT/thdttv/chunklist.m3u8
+115,Ha Giang TV (720p),OK,200,Playlist and sample segment responded,https://vtvgolive-ott4.vtvdigital.vn/live/hagiangtv/chunklist_2.m3u8
+116,Binh Thuan TV (720p),BAD,404,HTTP/network failure,https://dethich.pw/lamdong2/index.m3u8
+117,ON BiBi (1080p),OK,200,Playlist and sample segment responded,http://tldigital-vtvcab-tl4941320.duckdns.org:18080/263.m3u8?AdaptiveType=HLS
+118,Can Tho TV (1080p),REVIEW,0,HTTP/network failure,https://tldigital-lemonplay01-mrvibes-tl2848277.duckdns.org:8443/abr/ct1/v0/playlist.m3u8
+119,Can Tho TV 2 (1080p),REVIEW,0,HTTP/network failure,https://tldigital-lemonplay01-mrvibes-tl2848277.duckdns.org:8443/abr/ct2/v0/playlist.m3u8
+120,Can Tho TV 3 (1080p),REVIEW,0,HTTP/network failure,https://tldigital-lemonplay01-mrvibes-tl2848277.duckdns.org:8443/abr/ct3/v0/playlist.m3u8
+121,An Giang TV 1 (576p),OK,200,Playlist and sample segment responded,https://luuchieu.truyenhinhso.vn/media/live/EC0F7C1B237EB60327827853/index.m3u8
+122,You TV,REVIEW,502,HTTP/network failure,https://freem3u.xyz/api/live/play.m3u8?vid=31
+123,HiTV,REVIEW,502,HTTP/network failure,https://freem3u.xyz/api/live/play.m3u8?vid=32
+124,Da Vinci,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/fnxhd2/davincihd_vhls.smil/chunklist.m3u8
+125,KiX,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/fnxhd2/kixhd_vhls.smil/chunklist.m3u8
+126,TVB VIỆT NAM,OK,200,Playlist and sample segment responded,https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist1080p.m3u8
+127,VTV1,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/live/media/vtv1/live247-hls-avc/index.m3u8
+128,VTV2,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/live/media/vtv2/live247-hls-avc/index.m3u8
+129,VTV3,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/live/media/vtv3/live247-hls-avc/index.m3u8
+130,VTV4,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/live/media/vtv4/live247-hls-avc/index.m3u8
+131,VTV5,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/live/media/vtv5/live247-hls-avc/index.m3u8
+132,VTV6,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/live/media/vtv6/live247-hls-avc/index.m3u8
+133,VTV5 Tây Nam Bộ,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/live/media/vtv5tnb/live-hls-avc/index.m3u8
+134,VTV5 Tây Nguyên,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/live/media/vtv5tn/live-hls-avc/index.m3u8
+135,VTV7,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/live/media/vtv7/live247-hls-avc/index.m3u8
+136,VTV8,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/live/media/vtv8/live-hls-avc/index.m3u8
+137,VTV9,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/live/media/vtv9/live247-hls-avc/index.m3u8
+138,VTV10,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/live/media/vtv10/live247-hls-avc/index.m3u8
+139,HTV1,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/epzhd1/htv1_vhls.smil/chunklist.m3u8
+140,HTV2,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/epzhd1/htv2hd_vhls.smil/chunklist.m3u8
+141,HTV3,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/epzhd1/htv3_hls.smil/chunklist.m3u8
+142,HTV4,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/epzhd1/htv4_hls.smil/chunklist.m3u8
+143,HTV5,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/fnxsd1/btv9_hls.smil/chunklist.m3u8
+144,HTV7,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/live/media/htv7/live247-hls-avc/index.m3u8
+145,HTV9,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/epzhd1/htv9hd_vhls.smil/chunklist.m3u8
+146,HTV Thể Thao,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/live/media/htvthethao/live247-hls-avc/index.m3u8
+147,HTVC Ca Nhạc,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/epzhd1/htvcmusic_vhls.smil/chunklist.m3u8
+148,HTVC Du Lịch và Cuộc Sống,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/epzhd1/htvcdulich_vhls.smil/chunklist.m3u8
+149,HTVC Gia Đình,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/epzhd1/htvcgiadinh_vhls.smil/chunklist.m3u8
+150,HTVC Phim,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/epzhd1/htvcmovieshd_vhls.smil/chunklist.m3u8
+151,HTVC Phụ Nữ,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/epzhd1/htvcphunu_vhls.smil/chunklist.m3u8
+152,HTVC Thuần Việt,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/epzhd1/htvcthuanviethd_vhls.smil/chunklist.m3u8
+153,HTVC+,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/epzhd1/htvcplus_vhls.smil/chunklist.m3u8
+154,ON VFamily,REVIEW,502,HTTP/network failure,https://freem3u.xyz/api/live/play.m3u8?vid=187
+155,SCTV2,REVIEW,502,HTTP/network failure,https://freem3u.xyz/api/live/play.m3u8?vid=201
+156,SCTV4K,REVIEW,403,Access denied / possibly region restricted,https://vips-livecdn.fptplay.net/live/media/antv/live-hls-avc/index.m3u8
+157,SCTV6 HD,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/epzhd2/film360_vhls.smil/chunklist.m3u8
+158,VietNam Today,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/fnxhd1/vntoday_vhls.smil/chunklist.m3u8
+159,TH Vĩnh Long 1,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/live/media/vinhlong1/live247-hls-avc/index.m3u8
+160,TH Vĩnh Long 2,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/live/media/vinhlong2/live247-hls-avc/index.m3u8
+161,TH Vĩnh Long 3,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/live/media/vinhlong3/live247-hls-avc/index.m3u8
+162,TH Vĩnh Long 4,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/epzhd2/vinhlong4hd_vhls.smil/chunklist.m3u8
+163,TH Vĩnh Long 5,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/epzsd1/vinhlong5_vhls.smil/chunklist.m3u8
+164,TH An Giang 1,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/epzsd1/angiang01_hls.smil/chunklist.m3u8
+165,TH An Giang 2,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/epzsd1/angiang_hls.smil/chunklist.m3u8
+166,TH An Giang 3,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/epzsd1/angiang03_hls.smil/chunklist.m3u8
+167,TH Cà Mau,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/epzsd1/camau_hls.smil/chunklist.m3u8
+168,TH Cần Thơ 1,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/epzsd1/cantho_hls.smil/chunklist.m3u8
+169,TH Cần Thơ 2,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/epzsd1/cantho02_vhls.smil/chunklist.m3u8
+170,TH Cần Thơ 3,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/epzsd1/cantho03_hls.smil/chunklist.m3u8
+171,TH Đồng Nai 1,BAD,404,Master playlist OK; variant failed: HTTP/network failure,http://118.107.85.4:1935/live/smil:DNTV1.smil/playlist.m3u8
+172,TH Đồng Nai 2,BAD,404,Master playlist OK; variant failed: HTTP/network failure,http://118.107.85.4:1935/live/smil:DNTV2.smil/playlist.m3u8
+173,TH Đồng Tháp 1,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/epzsd1/dongthap_vhls.smil/chunklist.m3u8
+174,TH Đồng Tháp 2,OK,200,Playlist and sample segment responded,https://618b88f69e53b.streamlock.net/THDT2/thdttv2/playlist.m3u8
+175,TH Lâm Đồng 1,REVIEW,0,HTTP/network failure,http://118.107.85.5:1935/live/smil:LTV.smil/chunklist.m3u8
+176,TH Lâm Đồng 2,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/epzsd1/lamdong02_hls.smil/chunklist.m3u8
+177,TH Lâm Đồng 3,REVIEW,0,HTTP/network failure,https://cloudstreamthdn.tek4tv.vn/live/smil:daknong.smil/playlist.m3u8
+178,TH Tây Ninh 1,OK,200,Playlist and sample segment responded,https://live.mediatech.vn/live/2851dc2c9af68834814a89e61db0faee561/playlist.m3u8
+179,DaNangTV1 HD,OK,200,Playlist and sample segment responded,https://live.mediatech.vn/live/285b59a111d76974225a8e3004bfc31a509/playlist.m3u8
+180,DaNangTV2 HD,OK,200,Playlist and sample segment responded,https://live.mediatech.vn/live/2859145290d0d7947ef88b6240123b62474/playlist.m3u8
+181,TH Đắk Lắk,OK,200,Playlist and sample segment responded,https://cdn.drt.vn/live/285a27750861b964c27af22091662a74f2f/playlist.m3u8
+182,TH Gia Lai,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/epzsd1/gialai01_hls.smil/chunklist.m3u8
+183,TH Thừa Thiên Huế,REVIEW,0,HTTP/network failure,https://live.huetv.com.vn/TRT-Online/playlist.m3u8
+184,TH Khánh Hòa,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/epzsd1/khanhhoa_hls.smil/chunklist.m3u8
+185,TH Khánh Hòa 1,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/epzsd1/khanhhoa01_hls.smil/chunklist.m3u8
+186,TH Quảng Ngãi,OK,200,Playlist and sample segment responded,https://live.mediatech.vn/live/285aaa79b4b265a457d81bb72bc32e2c114/playlist.m3u8
+187,TH Quảng Trị,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/epzsd1/quangtri_hls.smil/chunklist.m3u8
+188,HanoiTV1 HD,REVIEW,0,HTTP/network failure,https://cloudstreamhntv.tek4tv.vn/capture/smil:HN1.smil/playlist.m3u8
+189,HanoiTV2 HD,REVIEW,0,HTTP/network failure,https://cloudstreamhntv.tek4tv.vn/live/smil:HN2.smil/playlist.m3u8
+190,TH Bắc Ninh,OK,200,Playlist and sample segment responded,https://live.mediatech.vn/live/285f5f227e988ab4445a2138091d3d62e8d/playlist.m3u8
+191,TH Cao Bằng,BAD,404,Master playlist OK; variant failed: HTTP/network failure,http://118.107.85.4:1935/live/smil:CRTV.smil/playlist.m3u8
+192,TH Điện Biên,REVIEW,0,HTTP/network failure,https://truyenhinh.vnptvas.vn/live.m3u8?c=vstv362&q=high&pkg=pkg11.hni
+193,TH Hà Tĩnh,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/fnxsd1/hatinh_hls.smil/chunklist.m3u8
+194,TH Hải Phòng 1,OK,200,Playlist and sample segment responded,https://live.mediatech.vn/live/285a4c99665fdf84e94956c66bc7dc7eb5d/playlist.m3u8
+195,TH Hải Phòng 3,OK,200,Playlist and sample segment responded,https://live.mediatech.vn/live/28548ca35823d41426d8b3da7ed82bdab13/playlist.m3u8
+196,TH Hưng Yên,OK,200,Playlist and sample segment responded,https://live.mediatech.vn/live/285f5449d7d7d2946e0bd2d54b7e60f25a4/playlist.m3u8
+197,TH Lai Châu,REVIEW,0,HTTP/network failure,https://truyenhinh.vnptvas.vn/live.m3u8?c=vstv361&q=high&pkg=pkg11.hni
+198,TH Lào Cai,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/fnxsd1/laocai_hls.smil/chunklist.m3u8
+199,TH Ninh Bình,OK,200,Playlist and sample segment responded,https://live.mediatech.vn/live/28597f8fd7ea5064d0f84ab00b3699dfd86/playlist.m3u8
+200,TH Nghệ An,OK,200,Playlist and sample segment responded,https://live.mediatech.vn/live/2859591eef2e92249b682db021f4247c364/playlist.m3u8
+201,TH Phú Thọ,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/fnxsd1/phutho_hls.smil/chunklist.m3u8
+202,TH Quảng Ninh 1,BAD,404,HTTP/network failure,https://live.baoquangninh.vn/qtvlive/tv1live.m3u8
+203,TH Quảng Ninh 3,OK,200,Playlist and sample segment responded,https://live.baoquangninh.vn/qtvlive/tv3live.m3u8
+204,TH Sơn La,OK,200,Playlist and sample segment responded,https://live.mediatech.vn/live/28595222e707a364251b8724717894baa46/playlist.m3u8
+205,TH Thanh Hóa,REVIEW,0,HTTP/network failure,https://truyenhinh.vnptvas.vn/live.m3u8?c=vstv525&q=sd&pkg=pkg12.hni
+206,TH Tuyên Quang,REVIEW,403,Access denied / possibly region restricted,https://live.fptplay53.net/fnxsd1/tuyenquang_hls.smil/chunklist.m3u8
