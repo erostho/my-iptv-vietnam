@@ -1,0 +1,24 @@
+name: Audit IPTV playlist
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "30 1 * * *"
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check playlist streams
+        run: python scripts/check_playlist.py
+      - name: Publish audit report
+        uses: actions/upload-artifact@v4
+        with:
+          name: playlist-audit
+          path: audit/
+          retention-days: 14
