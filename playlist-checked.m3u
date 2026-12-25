@@ -1,5 +1,5 @@
 #EXTM3U
-# Playlist filtered by automated HTTP/HLS probe. OK means playlist and one sample segment responded; not a guarantee of playback in APTV or in every region.
+# Playlist video-only: TV and video streams. Existing channel URLs preserved; HTTP/HLS probe does not guarantee APTV playback.
 #EXTINF:-1 tvg-id="CaMauTV.vn@SD",Cà Mau TV (720p) [Geo-blocked]
 https://tv.ctvcamau.vn/live/tv/tv.m3u8
 #EXTINF:-1 tvg-id="CanThoTV2.vn@SD",Can Tho TV 2 (1080p)
@@ -168,11 +168,3 @@ https://live.mediatech.vn/live/28595222e707a364251b8724717894baa46/playlist.m3u8
 https://live.huetv.com.vn/TRT-Online/playlist.m3u8
 #EXTINF:-1 tvg-id="hue" group-title="Địa phương",HueTV - TRT Huế (nguồn cộng đồng 2)
 https://live.trt.com.vn/TRT-Online/chunklist.m3u8
-#EXTINF:-1 group-title="Nhạc Việt",ZingRadio 8 - Bolero (nguồn cộng đồng)
-https://multi-playlist-zmp3.zmdcdn.me/ioZs7yhxUxk/zhls/playback-realtime/5bace800d4453d1b6454/index.m3u8
-#EXTINF:-1 group-title="Nhạc Việt",Radio Nhạc Dân Ca (Zeno - nguồn cộng đồng)
-https://stream.zeno.fm/a2dbs2tq1p8uv
-#EXTINF:-1 group-title="Nhạc Việt",Radio Nhạc Vàng Xưa (Zeno - nguồn cộng đồng)
-https://stream.zeno.fm/x2z45v7d84zuv
-#EXTINF:-1 group-title="Nhạc Việt",Cải Lương Việt Nam (Zeno - nguồn cộng đồng)
-https://stream.zeno.fm/0trm6wrnga0uv
